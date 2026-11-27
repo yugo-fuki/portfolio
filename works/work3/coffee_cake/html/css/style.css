@@ -1,0 +1,468 @@
+@charset "UTF-8";
+
+html {
+  font-size: 100%;
+}
+
+body {
+  background-color: #f2ece1;
+  color: #333;
+  font-family: 'Meiryo', 'Hiragino Sans', sans-serif;
+}
+
+img {
+  max-width: 100%;
+  vertical-align: bottom;
+}
+
+li {
+  list-style: none;
+}
+
+a {
+  color: #333;
+  text-decoration: none;
+}
+
+a:hover {
+  vertical-align: bottom;
+}
+
+iframe {
+  vertical-align: bottom;
+}
+
+/* ヘッダー */
+
+.header-area {
+  display: flex;
+  padding: 50px;
+  margin-bottom: 50px;
+  gap: 50px;
+}
+
+.header-area .header {
+  text-align: center;
+  max-width: 130px;
+}
+
+.header .logo {
+  margin-bottom: 50px;
+}
+
+.header .logo a {
+  display: block;
+}
+
+.header .menu {
+  font-size: 14px;
+}
+
+.header .menu li {
+  margin-bottom: 30px;
+}
+
+.header-area .mainvisual {
+  width: 100%;
+  position: relative;
+}
+
+.header-area .mainvisual img {
+  border-radius: 30px;
+  width: 100%;
+  height: 500px;
+  object-fit: cover;
+
+}
+
+/* .concept */
+
+.wrapper {
+  max-width: 1040px;
+  padding: 0 20px;
+  margin: 0 auto;
+}
+
+.btn {
+  width: 200px;
+  display: block;
+  padding: 10px 0;
+  border: 1px solid #333;
+  border-radius: 50px;
+  text-align: center;
+  font-size: 14px;
+  position: relative;
+}
+
+.btn a {
+  display: inline-block;
+}
+
+.btn::before {
+  content: "";
+  width: 25px;
+  height: 1.1px;
+  background-color: #333;
+  position: absolute;
+  top: 20px;
+  right: 15px;
+}
+
+.btn::after {
+  content: "";
+  width: 8px;
+  height: 1px;
+  background-color: #333;
+  position: absolute;
+  top: 18px;
+  right: 14px;
+  transform: rotate(35deg);
+}
+
+.btn:hover {
+  transition: all .6s;
+  background-color: #333;
+  color: #fff;
+}
+
+.btn:hover::after,
+.btn:hover::before {
+  background-color: #fff;
+  transition: all .6s;
+}
+
+.section-title-v {
+  writing-mode: vertical-lr;
+  letter-spacing: 0.1em;
+}
+
+.section-title-v .ja {
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.section-title-v .en {
+  font-size: 14px;
+  font-weight: normal;
+}
+
+/* #menu */
+
+.section-title-h {
+  letter-spacing: 0.1em;
+  margin-bottom: 20px;
+}
+
+.section-title-h .ja {
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.section-title-h .en {
+  font-size: 14px;
+  font-weight: normal;
+}
+
+/* #footer */
+
+#footer {
+  padding-top: 40px;
+}
+
+#footer .logo {
+  width: 100px;
+  margin: 0 auto 50px;
+}
+
+#footer .menu {
+  display: flex;
+  gap: 30px;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 10px;
+}
+
+#footer .menu li {
+  font-size: 14px;
+}
+
+#footer .sns {
+  display: flex;
+  gap: 30px;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 60px;
+}
+
+#footer .sns li {
+  font-size: 14px;
+}
+
+#footer .copyright {
+  background-color: #9a8865;
+  color: #fff;
+  padding: 20px 0;
+  font-size: 10px;
+  text-align: center;
+}
+
+/* #access */
+
+#access {
+  background-color: #e9e1d1;
+  padding: 80px 0;
+}
+
+#access .inner {
+  display: flex;
+}
+
+#access dl {
+  flex-shrink: 0;
+  width: 280px;
+}
+
+#access dt {
+  margin-bottom: 5px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+#access dd {
+  margin-bottom: 20px;
+  font-size: 14px;
+}
+
+#access dd:nth-of-type(5) {
+  margin-bottom: 0;
+}
+
+#access iframe {
+  max-width: 580px;
+  height: 360px;
+  width: 100%;
+  margin-left: 60px;
+  margin-right: 40px;
+}
+
+/* concept.html */
+
+.page-title {
+  width: 300px;
+  background-color: #f2ece1;
+  text-align: center;
+  position: absolute;
+  padding-top: 15px;
+  bottom: 0;
+  left: 0;
+  border-radius: 0 30px 0 0;
+}
+
+.page-title .ja {
+  display: block;
+  font-size: 14px;
+  font-weight: normal;
+  margin-bottom: 5px;
+}
+
+.page-title .en {
+  display: block;
+  font-size: 28px;
+  letter-spacing: .1em;
+  font-weight: bold;
+}
+
+/* concept.html */
+
+.wrapper-1300 {
+  max-width: 1340px;
+  padding: 0 20px;
+  margin: 0 auto;
+}
+
+@media screen and (max-width: 767px) {
+
+  /* header */
+
+  .header-area {
+    flex-direction: column;
+    gap: 0;
+    padding: 20px;
+    margin-bottom: 40px;
+  }
+
+  .header {
+    max-width: 100%;
+    margin: 0 auto 20px;
+  }
+
+  .header .logo {
+    max-width: 80px;
+    margin: 0 auto;
+  }
+
+  .header-area .mainvisual img {
+    object-fit: contain;
+    height: auto;
+  }
+
+  /* hamburger */
+
+  .header .hamburger {
+    width: 50px;
+    height: 50px;
+    background-color: #333;
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    border-radius: 10px;
+    cursor: pointer;
+    z-index: 20;
+  }
+
+  .header .hamburger span {
+    width: 30px;
+    height: 2px;
+    border-radius: 1px;
+    background-color: #fff;
+    position: absolute;
+    left: 10px;
+    transition: all .4s;
+  }
+
+  .header .hamburger span:nth-of-type(1) {
+    top: 16px;
+  }
+
+  .header .hamburger span:nth-of-type(2) {
+    top: 25px;
+  }
+
+  .header .hamburger span:nth-of-type(3) {
+    top: 34px;
+  }
+
+  .header .navi {
+    background-color: #fff;
+    width: 100%;
+    height: 100vh;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 10;
+    opacity: 0;
+    visibility: hidden;
+  }
+
+  .header .navi .menu {
+    padding: 80px 0;
+    width: 100%;
+    height: 100vh;
+    overflow: auto;
+  }
+
+  .header .navi.active {
+    opacity: 1;
+    visibility: visible;
+    transition: all .6s;
+  }
+
+  .header .hamburger.active span:nth-of-type(1) {
+    top: 25px;
+    transform: rotate(-45deg);
+  }
+
+  .header .hamburger.active span:nth-of-type(2) {
+    opacity: 0;
+  }
+
+  .header .hamburger.active span:nth-of-type(3) {
+    top: 25px;
+    transform: rotate(45deg);
+  }
+
+  /* .cpncept */
+
+  .section-title-v {
+    writing-mode: horizontal-tb;
+    margin-bottom: 20px;
+  }
+
+  .section-title-v .ja {
+    font-size: 22px;
+  }
+
+  .section-title-v .en {
+    font-size: 10px;
+  }
+
+  /* #menu */
+
+  .section-title-h .ja {
+    font-size: 22px;
+  }
+
+  .section-title-h .en {
+    font-size: 10px;
+  }
+
+  /* #footer */
+
+  #footer {
+    padding-top: 30px;
+  }
+
+  #footer .logo {
+    width: 80px;
+    margin: 0 auto 30px;
+  }
+
+  #footer .menu {
+    gap: 20px;
+  }
+
+  #footer .menu li {
+    font-size: 12px;
+  }
+
+  #footer .sns {
+    gap: 20px;
+    margin-bottom: 30px;
+  }
+
+  #footer .sns li {
+    font-size: 12px;
+  }
+
+  /* #access */
+
+  #access {
+    padding: 60px 0;
+  }
+
+  #access .inner {
+    flex-direction: column-reverse;
+  }
+
+  #access iframe {
+    max-width: 100%;
+    height: 240px;
+    margin: 0 auto 20px;
+  }
+
+  /* concept.html */
+
+  .page-title {
+    width: 180px;
+    line-height: 0.8;
+  }
+
+  .page-title .ja {
+    font-size: 10px;
+  }
+
+  .page-title .en {
+    font-size: 18px;
+  }
+}
